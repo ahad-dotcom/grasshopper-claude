@@ -1,0 +1,6 @@
+# Ignore sensitive config
+includes/config.php
+
+# OS files
+.DS_Store
+Thumbs.db
